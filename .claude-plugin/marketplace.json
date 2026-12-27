@@ -1,0 +1,12 @@
+{
+  "name": "ia-2027",
+  "owner": { "name": "Daniel Medina" },
+  "description": "El ejemplo del video «Lo que un product manager necesita entender de IA para 2027».",
+  "plugins": [
+    {
+      "name": "despachos-ejemplo",
+      "source": "./despachos-ejemplo",
+      "description": "Datos de ejemplo, una conexión de solo lectura y la página de la palabra «represado»."
+    }
+  ]
+}

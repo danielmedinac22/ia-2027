@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "despachos": {
+      "command": "python3",
+      "args": ["despachos-ejemplo/servidor/conector_ejemplo.py"]
+    }
+  }
+}

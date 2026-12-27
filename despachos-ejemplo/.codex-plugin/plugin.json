@@ -1,0 +1,8 @@
+{
+  "name": "despachos-ejemplo",
+  "description": "Una conexión de solo lectura a datos de ejemplo y la página que dice cómo se cuenta un paquete represado.",
+  "version": "1.1.0",
+  "author": { "name": "Daniel Medina" },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.codex.json"
+}
