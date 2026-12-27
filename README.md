@@ -76,6 +76,8 @@ claude plugin marketplace add ./
 claude plugin install despachos-ejemplo@ia-2027
 ```
 
+Si no quieres bajar la carpeta, cambia `./` por `danielmedinac22/ia-2027`. En Codex también funciona.
+
 Para quitarlo:
 
 ```bash
